@@ -763,7 +763,7 @@ document.getElementById('cmd-groups').innerHTML = COMMANDS.map(cmdGroupHTML).joi
 
 const totalCmds = COMMANDS.reduce((a,g) => a+g.commands.length, 0);
 document.getElementById('countcmd').textContent = totalCmds + ' komut';
-document.getElementById('cmd-footer').textContent = totalCmds + ' admin komutu · codderdragon scripts';
+document.getElementById('cmd-footer').textContent = totalCmds + ' admin komutu · codderdragon scripts · © 2026 Kaan Can Baydar';
 
 document.getElementById('cmd-chips').innerHTML = COMMANDS
   .map(g => `<a class="chip" href="#cmd-${g.slug}">${g.icon} ${g.title.split('—')[0].trim()}</a>`).join('');
